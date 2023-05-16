@@ -1,5 +1,5 @@
 # Vind je weg 
 
-- [Analyse]()
+- [Opdracht]()
 - [Ontwerpen]()
 - [Bouwen]()
